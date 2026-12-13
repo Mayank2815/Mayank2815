@@ -1,24 +1,30 @@
-# 💫 About Me:
-Hi, I’m Mayank — a Frontend Engineer specializing in Angular and scalable UI architectures.<br><br>I currently work as a Computer Scientist at Belzabar Software Design India Pvt. Ltd., where I design, implement, and evolve enterprise-grade frontend systems for large, service-driven applications. My work focuses on building modular, maintainable Angular architectures using component-driven design, RxJS-based reactive patterns, and strict separation of concerns to ensure long-term scalability and performance.<br><br>I have strong experience developing data-intensive user interfaces, including systems that rely on lazy-loaded modules, paginated APIs, infinite scrolling, and optimized change-detection strategies. I place a strong emphasis on eliminating frontend anti-patterns such as timing-based logic and circular dependencies by adopting event-driven, state-based, and observable-first design approaches.<br><br>I joined Belzabar as a Frontend Developer Intern in September 2024 and transitioned to a full-time role in April 2025, taking on increased ownership in frontend architecture decisions, reusable component libraries, and cross-module UI consistency across platforms such as Automation Designer, CORE systems, and dashboard-driven applications.
+# Mayank Mohan Pandey
 
+**Full-stack software engineer · Angular, TypeScript, Node.js, Python · AI & LLM applications**
+Noida, India · [LinkedIn](https://www.linkedin.com/in/mayank-mohan-pandey) · [Email](mailto:mayankp2815@gmail.com)
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mayank-mohan-pandey) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mayankp2815@gmail.com) 
+I build web apps end to end. At Belzabar I work on Expertly, a multi-tenant low-code platform for government and enterprise clients, in Angular, TypeScript and RxJS, with backend work in Python, Node.js and Java. I also build LLM features: tool calling, RAG search and MCP servers, covered by tests before they ship.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=flat&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=flat&logo=angularjs&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=flat&logo=react) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![Jasmine](https://img.shields.io/badge/jasmine-%238A4182.svg?style=flat&logo=jasmine&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=flat&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=flat&logo=reactivex&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=flat&logo=SASS&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=flat&logo=styled-components&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=flat&logo=webpack&logoColor=black) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=flat&logo=WordPress&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=flat&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=flat&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=flat&logo=Adobe%20After%20Effects&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Jasmine](https://img.shields.io/badge/-Jasmine-%238A4182?style=flat&logo=Jasmine&logoColor=white) ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=flat&logo=sentry&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Mayank2815&theme=neon&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Mayank2815&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Mayank2815&theme=neon&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Currently building
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Mayank2815&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+- **3D portfolio:** an interactive 3D site with motion and scroll effects, going live on Cloudflare
+- **BeforeYes v2:** turning my compatibility-report app (Next.js, Firebase, LLM reports) into a production-grade product
+- **Two AI projects:** a RAG application and an AI-powered full-stack app, each from code to a live URL
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+Links go here as each one goes live.
 
----
-[![](https://visitcount.itsvg.in/api?id=Mayank2815&icon=0&color=0)](https://visitcount.itsvg.in)
+## Highlights from work
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- Core engineer on Expertly (Page Designer, Automation Designer, staff and public portals), Angular 15 to 19
+- Built a full-stack release tracker with an MCP server, a sandboxed Claude assistant and embeddings-based RAG search
+- Built a Playwright visual-regression harness covering 383 screens across 3 tenants per run
+- Grew the frontend unit-test suite to about 24,100 tests
+
+## Tech
+
+[![Tech](https://skillicons.dev/icons?i=angular,ts,react,nextjs,nodejs,python,java,postgres,docker,nginx,tailwind,threejs&theme=dark)](https://skillicons.dev)
+
+- **Frontend:** Angular, RxJS, React, Next.js, TypeScript, Angular Material, Tailwind
+- **Backend and data:** Node.js, Express, Python, Java (Spring), REST, WebSockets, Server-Sent Events, PostgreSQL
+- **AI and LLM:** RAG, embeddings, tool calling, MCP, Claude and Gemini APIs
+- **Testing and delivery:** Jasmine, Karma, Jest, Vitest, Playwright, pytest, Docker, nginx, Sentry
