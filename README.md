@@ -1,6 +1,7 @@
 # Mayank Mohan Pandey
 
 **Full-stack software engineer · Angular, TypeScript, Node.js, Python · AI & LLM applications**
+
 Noida, India · [LinkedIn](https://www.linkedin.com/in/mayank-mohan-pandey) · [Email](mailto:mayankp2815@gmail.com)
 
 I build web apps end to end. At Belzabar I work on Expertly, a multi-tenant low-code platform for government and enterprise clients, in Angular, TypeScript and RxJS, with backend work in Python, Node.js and Java. I also build LLM features: tool calling, RAG search and MCP servers, covered by tests before they ship.
